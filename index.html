@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O Despertar — Caminhe com Cristo</title>
+<meta name="description" content="O Despertar é um convite para caminhar com Cristo — com graça, verdade e presença. Sem performance. Sem religiosidade pesada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#F7F4EF;
+  --txt:#1C1917;
+  --cinza:#57534E;
+  --linha:rgba(28,25,23,0.1);
+  --terra:#8B4513;
+  --cobre:#C17A3A;
+  --cobre-l:#D4975A;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',sans-serif;font-weight:300;overflow-x:hidden}
+
+/* utilitários */
+.eyebrow{font-size:11px;letter-spacing:7px;text-transform:uppercase;color:var(--terra);display:block;margin-bottom:18px;opacity:0.8}
+.lora{font-family:'Lora',serif}
+.h-sec{font-family:'Lora',serif;font-weight:400;font-size:clamp(24px,3.2vw,40px);line-height:1.2;margin-bottom:24px;color:var(--txt)}
+.h-sec em{font-style:italic;color:var(--cobre)}
+.p-sec{font-size:clamp(15px,1.5vw,17px);color:var(--cinza);line-height:1.95;margin-bottom:16px}
+.p-sec strong{color:var(--txt);font-weight:400}
+.divisor{border:none;border-top:1px solid var(--linha)}
+.pad{padding:96px 40px}
+.max700{max-width:700px;margin:0 auto}
+.max900{max-width:900px;margin:0 auto}
+.max1100{max-width:1100px;margin:0 auto}
+.vers-bl{border-left:3px solid var(--cobre);padding:14px 20px;margin:28px 0}
+.vers-t{font-family:'Lora',serif;font-style:italic;font-size:clamp(15px,1.7vw,19px);color:var(--cobre);line-height:1.6;margin-bottom:6px}
+.vers-r{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--cinza)}
+.btn-s{display:inline-block;background:var(--terra);color:#FAF7F2;padding:15px 42px;font-family:'Inter',sans-serif;font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:500;text-decoration:none;transition:background .3s;border:none;cursor:pointer}
+.btn-s:hover{background:var(--cobre)}
+.btn-o{display:inline-block;border:1px solid rgba(139,69,19,.35);color:var(--terra);padding:15px 42px;font-family:'Inter',sans-serif;font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:400;text-decoration:none;transition:all .3s;background:none;cursor:pointer}
+.btn-o:hover{background:rgba(139,69,19,.05);border-color:var(--terra)}
+
+/* ── HERO PRINCIPAL ───────────────────────────── */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 32px 60px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 35%,rgba(193,122,58,.07) 0%,transparent 70%);pointer-events:none}
+.orn{display:flex;align-items:center;gap:16px;margin-bottom:32px;opacity:0;animation:fu 1s ease .2s forwards}
+.orn span{height:1px;width:52px;background:var(--terra);opacity:.4}
+.orn em{font-size:11px;letter-spacing:7px;text-transform:uppercase;color:var(--terra);font-style:normal}
+.hero-h{font-family:'Lora',serif;font-weight:400;font-size:clamp(34px,5.5vw,72px);line-height:1.08;color:var(--txt);margin-bottom:20px;opacity:0;animation:fu 1s ease .35s forwards}
+.hero-h em{font-style:italic;color:var(--cobre)}
+.hero-sub{font-size:clamp(15px,1.6vw,18px);color:var(--cinza);max-width:520px;line-height:1.9;margin:0 auto 48px;opacity:0;animation:fu 1s ease .5s forwards}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;opacity:0;animation:fu 1s ease .65s forwards}
+.scroll-h{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;opacity:0;animation:fu 1s ease 1.1s forwards}
+.scroll-h span{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--cinza)}
+.scroll-ln{width:1px;height:38px;background:linear-gradient(to bottom,var(--terra),transparent);animation:sc 2s ease infinite}
+
+/* ── VERSÍCULO ANCORA ───────────────────────────── */
+.ancora{padding:96px 40px;text-align:center;background:linear-gradient(to bottom,var(--bg),rgba(193,122,58,.04),var(--bg))}
+.ancora-t{font-family:'Lora',serif;font-style:italic;font-weight:400;font-size:clamp(22px,3vw,40px);color:var(--txt);max-width:680px;margin:0 auto 18px;line-height:1.45}
+.ancora-r{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--cinza)}
+
+/* ── CENTRO ─────────────────────────────────── */
+.centro{padding:96px 40px}
+.centro-inner{max-width:700px;margin:0 auto}
+.centro-frase{font-family:'Lora',serif;font-style:italic;font-size:clamp(20px,2.5vw,30px);color:var(--terra);line-height:1.5;margin:32px 0;padding-left:24px;border-left:3px solid rgba(139,69,19,.3)}
+
+/* ── TRÊS CONVITES ──────────────────────────── */
+.convites{padding:96px 40px}
+.conv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--linha);margin-top:52px}
+.conv-item{padding:44px 36px;background:var(--bg);transition:background .3s;cursor:default}
+.conv-item:hover{background:rgba(193,122,58,.03)}
+.conv-n{font-size:64px;font-family:'Lora',serif;color:var(--terra);opacity:.1;line-height:1;margin-bottom:16px}
+.conv-vers{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--cobre);margin-bottom:10px;opacity:.85}
+.conv-h{font-family:'Lora',serif;font-size:22px;color:var(--txt);margin-bottom:12px}
+.conv-t{font-size:clamp(14px,1.4vw,16px);color:var(--cinza);line-height:1.85}
+
+/* ── O QUE É ─────────────────────────────────── */
+.oque{padding:96px 40px;background:linear-gradient(135deg,rgba(139,69,19,.04) 0%,transparent 60%)}
+
+/* ── ECOSSISTEMA (funil) ─────────────────────── */
+.ecossistema{padding:96px 40px}
+.eco-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:52px}
+.eco-card{border:1px solid var(--linha);padding:32px 28px;position:relative;overflow:hidden;transition:border-color .3s}
+.eco-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--terra);transform:scaleX(0);transition:transform .4s;transform-origin:left}
+.eco-card:hover::after{transform:scaleX(1)}
+.eco-card:hover{border-color:rgba(139,69,19,.28)}
+.eco-tag{font-size:10px;letter-spacing:5px;text-transform:uppercase;color:var(--terra);margin-bottom:12px;display:block;opacity:.8}
+.eco-h{font-family:'Lora',serif;font-size:20px;color:var(--txt);margin-bottom:8px}
+.eco-sub{font-size:13px;color:var(--cobre);font-style:italic;margin-bottom:10px}
+.eco-t{font-size:clamp(13px,1.3vw,15px);color:var(--cinza);line-height:1.8}
+.eco-link{display:inline-block;margin-top:14px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--terra);border-bottom:1px solid rgba(139,69,19,.3);padding-bottom:2px;text-decoration:none}
+
+/* ── OS 12 ───────────────────────────────────── */
+.doze{padding:96px 40px;background:linear-gradient(to bottom,var(--bg),rgba(193,122,58,.04),var(--bg))}
+.doze-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-top:52px}
+.doze-card{border:0.5px solid var(--linha);padding:20px 16px;transition:border-color .2s,background .2s;cursor:pointer;text-align:center}
+.doze-card:hover{border-color:rgba(139,69,19,.3);background:rgba(193,122,58,.03)}
+.doze-num{font-size:10px;color:var(--cinza);letter-spacing:2px;margin-bottom:6px}
+.doze-nome{font-family:'Lora',serif;font-size:15px;color:var(--txt);margin-bottom:4px}
+.doze-disc{font-size:12px;color:var(--cinza)}
+
+/* ── MESAS ───────────────────────────────────── */
+.mesas{padding:96px 40px}
+.mesa-enc-vazio{text-align:center;padding:56px 32px;border:1px dashed rgba(139,69,19,.2);margin-top:48px}
+
+/* ── MODAL ───────────────────────────────────── */
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(28,25,23,.72);z-index:200;align-items:center;justify-content:center;padding:20px}
+.modal-bg.open{display:flex}
+.modal{background:var(--bg);border:1px solid var(--linha);padding:44px 40px;max-width:520px;width:100%;position:relative;max-height:90vh;overflow-y:auto}
+.modal-x{position:absolute;top:16px;right:20px;background:none;border:none;color:var(--cinza);font-size:20px;cursor:pointer}
+.campo{margin-bottom:18px}
+.campo label{display:block;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--cinza);margin-bottom:8px}
+.campo input,.campo select,.campo textarea{width:100%;background:rgba(28,25,23,.03);border:1px solid var(--linha);padding:12px 14px;color:var(--txt);font-family:'Inter',sans-serif;font-size:15px;font-weight:300;outline:none;transition:border-color .2s}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:rgba(139,69,19,.4)}
+.campo select{cursor:pointer;-webkit-appearance:none}
+.campo textarea{resize:vertical;min-height:80px;line-height:1.7}
+.c2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-ok{display:none;text-align:center;padding:20px 0}
+
+/* ── CTA FINAL ───────────────────────────────── */
+.cta-final{padding:140px 40px;text-align:center;position:relative;overflow:hidden}
+.cta-final::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 50%,rgba(139,69,19,.06) 0%,transparent 70%);pointer-events:none}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
+
+/* ── FOOTER ──────────────────────────────────── */
+footer{padding:36px 40px;border-top:1px solid var(--linha);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.f-brand{font-family:'Lora',serif;font-size:16px;color:var(--cinza);font-style:italic}
+.f-nav{display:flex;gap:24px}
+.f-nav a{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--cinza);text-decoration:none;transition:color .2s}
+.f-nav a:hover{color:var(--terra)}
+.f-sign{font-size:11px;color:rgba(87,83,78,.4);letter-spacing:1px}
+
+@keyframes fu{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sc{0%,100%{opacity:.3}50%{opacity:1}}
+@media(max-width:640px){
+  .pad,.centro,.convites,.oque,.ecossistema,.doze,.mesas,.ancora,.cta-final{padding:72px 24px}
+  .conv-grid{grid-template-columns:1fr}
+  .cta-btns,.hero-btns{flex-direction:column;align-items:center}
+  .modal{padding:28px 20px}
+  .c2{grid-template-columns:1fr}
+  footer{flex-direction:column;text-align:center}
+  .f-nav{justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ══ HERO ══════════════════════════════════════ -->
+<section class="hero">
+  <div class="orn"><span></span><em>O Despertar</em><span></span></div>
+  <h1 class="hero-h lora">
+    Há um convite que<br>nunca foi cancelado.<br>
+    <em>Ele ainda está aberto<br>para você.</em>
+  </h1>
+  <p class="hero-sub">O Despertar é um movimento de graça e caminhada centrado em Cristo — para toda pessoa que deseja encontrar vida, verdade e pertencimento real.</p>
+  <div class="hero-btns">
+    <a href="#convite" class="btn-s">Quero caminhar</a>
+    <a href="#ecossistema" class="btn-o">Como funciona</a>
+  </div>
+  <div class="scroll-h"><span>Role</span><div class="scroll-ln"></div></div>
+</section>
+
+<hr class="divisor">
+
+<!-- ══ VERSÍCULO ÂNCORA ══════════════════════════ -->
+<section class="ancora">
+  <p class="ancora-t">"Ide por todo o mundo e pregai o evangelho a toda criatura."</p>
+  <p class="ancora-r">Marcos 16.15 — NVI</p>
+</section>
+
+<hr class="divisor">
+
+<!-- ══ CENTRO: CRISTO ════════════════════════════ -->
+<section class="centro" id="convite">
+  <div class="centro-inner">
+    <span class="eyebrow">O centro de tudo</span>
+    <h2 class="h-sec">Não é uma nova religião.<br><em>É o convite contínuo<br>de Jesus para caminhar com Ele.</em></h2>
+    <p class="p-sec">O Despertar não nasceu de uma estratégia. Nasceu da observação de décadas sobre pessoas, dores, graça, liderança e transformação humana.</p>
+    <p class="p-sec">A convicção central é simples: <strong>Jesus continua chamando.</strong> Não para uma instituição, não para uma performance, não para uma denominação. Para um caminho vivo, honesto e cheio de graça.</p>
+    <div class="centro-frase">"Jesus não perguntou sobre a teologia da mulher samaritana.<br>Perguntou sobre a sede dela."</div>
+    <p class="p-sec">O Despertar existe para ajudar pessoas a despertar para Cristo, caminhar com Cristo, amadurecer em Cristo — e multiplicar graça onde estiverem. <strong>Sem performance. Sem peso institucional. Com fidelidade às Escrituras.</strong></p>
+    <div class="vers-bl">
+      <p class="vers-t">"Deus é espírito, e é necessário que os seus adoradores o adorem em espírito e em verdade."</p>
+      <p class="vers-r">João 4.24 — NVI</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divisor">
+
+<!-- ══ TRÊS CONVITES ══════════════════════════════ -->
+<section class="convites">
+  <div class="max1100">
+    <div class="max700">
+      <span class="eyebrow">Para quem é o Despertar</span>
+      <h2 class="h-sec">Um convite aberto<br><em>para toda pessoa</em></h2>
+      <p class="p-sec">O Despertar não é para um grupo específico. É para toda pessoa que deseja encontrar vida real em Cristo — de onde vier, como chegar.</p>
+    </div>
+    <div class="conv-grid">
+      <div class="conv-item">
+        <div class="conv-n">1</div>
+        <div class="conv-vers">Mateus 11.28 — NVI</div>
+        <div class="conv-h">Os que buscam descanso</div>
+        <div class="conv-t">Pessoas cansadas da performance espiritual — que ainda acreditam, mas não conseguem mais carregar o peso de ter que merecer. A graça é o chão firme que elas precisam encontrar.</div>
+      </div>
+      <div class="conv-item">
+        <div class="conv-n">2</div>
+        <div class="conv-vers">João 1.39 — NVI</div>
+        <div class="conv-h">Os que buscam verdade</div>
+        <div class="conv-t">Pessoas curiosas, questionadoras, que têm perguntas honestas e precisam de um espaço onde a dúvida tem cadeira — e não é tratada como falta de fé.</div>
+      </div>
+      <div class="conv-item">
+        <div class="conv-n">3</div>
+        <div class="conv-vers">Marcos 5.19 — NVI</div>
+        <div class="conv-h">Os que foram encontrados</div>
+        <div class="conv-t">Pessoas que já caminharam com Cristo por anos e querem frutificar novamente — ser enviadas, multiplicar graça, e ajudar outros a encontrar o mesmo caminho.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divisor">
+
+<!-- ══ O QUE É O DESPERTAR ═══════════════════════ -->
+<section class="oque">
+  <div class="max700">
+    <span class="eyebrow">A visão do movimento</span>
+    <h2 class="h-sec">Despertar para Cristo.<br>Caminhar com Cristo.<br><em>Multiplicar graça no mundo.</em></h2>
+    <p class="p-sec">O ser humano foi criado por Deus, ferido interiormente pela queda, vulnerável ao ressentimento, à comparação e ao isolamento — mas profundamente amado, alcançado pela graça e chamado à reconciliação.</p>
+    <p class="p-sec">O primeiro grande colapso humano após a queda não foi um pecado doutrinário. Foi o ressentimento — Caim olhou para Abel, comparou, se fechou. E Deus não o destruiu imediatamente. Primeiro foi conversar com ele.</p>
+    <div class="vers-bl">
+      <p class="vers-t">"Por que você está irado e por que o seu semblante está abatido? Se você fizer o bem, não será aceito?"</p>
+      <p class="vers-r">Gênesis 4.6-7 — NVI</p>
+    </div>
+    <p class="p-sec">O Evangelho é o caminho contrário ao ressentimento: reconciliação, graça, restauração, amor, pertencimento e transformação interior. O Despertar existe para ajudar pessoas a reconhecer o próprio interior, confrontar honestamente o que está lá — e encontrar graça do outro lado.</p>
+    <p class="p-sec">A base é Jesus Cristo revelado nas Escrituras. A linguagem é graça. O destino é maturidade.</p>
+  </div>
+</section>
+
+<hr class="divisor">
+
+<!-- ══ ECOSSISTEMA ════════════════════════════════ -->
+<section class="ecossistema" id="ecossistema">
+  <div class="max1100">
+    <div class="max700">
+      <span class="eyebrow">Como o movimento funciona</span>
+      <h2 class="h-sec">Um ecossistema vivo<br><em>de graça e caminhada</em></h2>
+      <p class="p-sec">O Despertar não é um programa. É um ecossistema — onde cada pessoa encontra o que precisa para o próximo passo da sua jornada com Cristo.</p>
+    </div>
+    <div class="eco-grid">
+      <div class="eco-card">
+        <span class="eco-tag">Primeiro passo</span>
+        <div class="eco-h">Os Ebooks</div>
+        <div class="eco-sub">Série O Recomeço — 12 volumes</div>
+        <div class="eco-t">12 ebooks que acompanham a jornada espiritual — do primeiro despertar até a multiplicação da graça. O primeiro é gratuito.</div>
+        <a href="ebook-desperto.pdf" download class="eco-link">Baixar Ebook 01 grátis</a>
+      </div>
+      <div class="eco-card">
+        <span class="eco-tag">Comunidade viva</span>
+        <div class="eco-h">A Mesa</div>
+        <div class="eco-sub">6 a 12 pessoas · quinzenal · em casas</div>
+        <div class="eco-t">O coração do movimento. Sem púlpito, sem microfone. Conversa honesta, Palavra e presença. Quando uma Mesa passa de 15, ela multiplica.</div>
+        <a href="#mesas" class="eco-link">Encontrar uma Mesa</a>
+      </div>
+      <div class="eco-card">
+        <span class="eco-tag">Família</span>
+        <div class="eco-h">A Roda</div>
+        <div class="eco-sub">Mensal · familiar · sem palco</div>
+        <div class="eco-t">Uma refeição, uma leitura, oração pelos filhos. A fé que passa de geração em geração não passa pela instituição — passa pela mesa de casa.</div>
+        <a href="#ecossistema" class="eco-link">Saiba mais</a>
+      </div>
+      <div class="eco-card">
+        <span class="eco-tag">Cidade</span>
+        <div class="eco-h">O Encontro</div>
+        <div class="eco-sub">Mensal · aberto · ampliado</div>
+        <div class="eco-t">Uma vez por mês todas as Mesas de uma cidade se encontram. Aberto para quem está chegando. O momento em que você descobre que não está sozinho.</div>
+        <a href="#mesas" class="eco-link">Cadastrar encontro</a>
+      </div>
+      <div class="eco-card">
+        <span class="eco-tag">Referência</span>
+        <div class="eco-h">Glossário</div>
+        <div class="eco-sub">12 termos · voz do movimento · NVI</div>
+        <div class="eco-t">Mesa, Roda, Faísca, Enviado — as palavras que usamos e por que elas importam. Um documento de identidade do movimento.</div>
+        <a href="glossario_despertar.pdf" download class="eco-link">Baixar PDF grátis</a>
+      </div>
+      <div class="eco-card">
+        <span class="eco-tag">Em breve</span>
+        <div class="eco-h">O App</div>
+        <div class="eco-sub">Bíblia Despertar · Android</div>
+        <div class="eco-t">Um ambiente espiritual vivo no bolso. Reflexões, jornadas, A Mesa, as 12 identidades e a Palavra — sem ansiedade, sem gamificação vazia.</div>
+        <span class="eco-link" style="opacity:.5;cursor:default">Em desenvolvimento</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divisor">
+
+<!-- ══ OS 12 ════════════════════════════════════ -->
+<section class="doze" id="identidades">
+  <div class="max1100">
+    <div class="max700">
+      <span class="eyebrow">As 12 identidades do movimento</span>
+      <h2 class="h-sec">Baseadas nos 12 discípulos.<br><em>Você não escolhe uma.<br>Você se reconhece nela.</em></h2>
+      <p class="p-sec">Cada pessoa que entra no Despertar carrega uma dimensão legítima da caminhada humana — dúvida, impulsividade, amor, coragem, profundidade, constância. Os 12 discípulos mostram que Jesus chama pessoas reais, com temperamentos reais, para uma missão real.</p>
+    </div>
+    <div class="doze-grid">
+      <div class="doze-card"><div class="doze-num">01</div><div class="doze-nome">O Conector</div><div class="doze-disc">André</div></div>
+      <div class="doze-card"><div class="doze-num">02</div><div class="doze-nome">A Faísca</div><div class="doze-disc">Pedro</div></div>
+      <div class="doze-card"><div class="doze-num">03</div><div class="doze-nome">O Guardião</div><div class="doze-disc">João</div></div>
+      <div class="doze-card"><div class="doze-num">04</div><div class="doze-nome">O Profeta</div><div class="doze-disc">Tiago Z.</div></div>
+      <div class="doze-card"><div class="doze-num">05</div><div class="doze-nome">O Questionador</div><div class="doze-disc">Filipe</div></div>
+      <div class="doze-card"><div class="doze-num">06</div><div class="doze-nome">O Honesto</div><div class="doze-disc">Natanael</div></div>
+      <div class="doze-card"><div class="doze-num">07</div><div class="doze-nome">O Restaurado</div><div class="doze-disc">Mateus</div></div>
+      <div class="doze-card"><div class="doze-num">08</div><div class="doze-nome">O Investigador</div><div class="doze-disc">Tomé</div></div>
+      <div class="doze-card"><div class="doze-num">09</div><div class="doze-nome">O Fiel</div><div class="doze-disc">Tiago A.</div></div>
+      <div class="doze-card"><div class="doze-num">10</div><div class="doze-nome">O Intercessor</div><div class="doze-disc">Tadeu</div></div>
+      <div class="doze-card"><div class="doze-num">11</div><div class="doze-nome">O Ativador</div><div class="doze-disc">Simão Z.</div></div>
+      <div class="doze-card"><div class="doze-num">12</div><div class="doze-nome">O Semeador</div><div class="doze-disc">André II</div></div>
+    </div>
+    <div style="text-align:center;margin-top:40px">
+      <a href="ebook-desperto.pdf" download class="btn-o">Comece pelo Ebook 01 e descubra a sua</a>
+    </div>
+  </div>
+</section>
+
+<hr class="divisor">
+
+<!-- ══ CRESCIMENTO ORGÂNICO ═══════════════════════ -->
+<section class="pad">
+  <div class="max700">
+    <span class="eyebrow">Como o Despertar cresce</span>
+    <h2 class="h-sec">Não por propaganda.<br><em>Por reconhecimento.</em></h2>
+    <p class="p-sec">Pessoas não espalham informação. Espalham identidade, emoção e pertencimento. O Despertar foi criado para crescer organicamente — como a Igreja primitiva crescia: por uma conversa que alguém precisava compartilhar, uma frase que alguém salvou, uma Mesa que naturalmente multiplicou.</p>
+    <p class="p-sec">Cada elemento do ecossistema é naturalmente compartilhável: frases, ebooks, experiências, reflexões, identidade visual, conversas, pausas, perguntas.</p>
+    <div class="vers-bl">
+      <p class="vers-t">"O reino dos céus é semelhante ao grão de mostarda que um homem tomou e semeou no seu campo. É a menor de todas as sementes, mas quando cresce, é maior do que todas as plantas do jardim."</p>
+      <p class="vers-r">Mateus 13.31-32 — NVI</p>
+    </div>
+    <p class="p-sec">O Despertar não cresce por urgência artificial ou pressão. Cresce porque pessoas cansadas reconhecem verdade — e porque pessoas encontradas por Cristo não conseguem ficar quietas.</p>
+  </div>
+</section>
+
+<hr class="divisor">
+
+<!-- ══ MESAS / ENCONTROS ══════════════════════════ -->
+<section class="mesas" id="mesas">
+  <div class="max900">
+    <span class="eyebrow">Onde acontece</span>
+    <h2 class="h-sec">Mesas reais,<br><em>em lugares reais</em></h2>
+    <p class="p-sec" style="max-width:560px">"Porque onde dois ou três se reúnem em meu nome, ali estou eu no meio deles." — Mateus 18.20 NVI</p>
+    <div class="mesa-enc-vazio" id="enc-vazio">
+      <div style="font-size:26px;margin-bottom:18px;opacity:.22">○</div>
+      <div style="font-family:'Lora',serif;font-size:20px;color:var(--txt);margin-bottom:10px">O primeiro encontro começa com você</div>
+      <p style="font-size:15px;color:var(--cinza);max-width:380px;margin:0 auto 26px;line-height:1.85">Se você já reúne pessoas — numa casa, num café, num parque — cadastre sua Mesa e apareça no mapa do Despertar.</p>
+      <button class="btn-o" onclick="abrirModal()">Cadastrar minha Mesa</button>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal-bg" id="modal-bg" onclick="fF(event)">
+  <div class="modal">
+    <button class="modal-x" onclick="fM()">✕</button>
+    <div id="fw">
+      <span class="eyebrow">Cadastro de Mesa</span>
+      <h2 style="font-family:'Lora',serif;font-size:26px;color:var(--txt);margin-bottom:8px">Coloque sua Mesa no mapa</h2>
+      <p style="font-size:14px;color:var(--cinza);margin-bottom:26px;line-height:1.7">Após revisão, seu grupo aparecerá aqui.</p>
+      <div class="campo"><label>Nome da Mesa</label><input id="fn" placeholder="Ex: Mesa do Bom Fim..."></div>
+      <div class="c2">
+        <div class="campo"><label>Cidade</label><input id="fc" placeholder="Porto Alegre"></div>
+        <div class="campo"><label>Estado</label><input id="fe" placeholder="RS"></div>
+      </div>
+      <div class="campo"><label>Tipo</label>
+        <select id="ft"><option value="">Selecione...</option>
+          <option value="mesa">A Mesa (quinzenal)</option>
+          <option value="roda">A Roda (mensal, familiar)</option>
+          <option value="encontro">O Encontro (mensal, aberto)</option>
+        </select>
+      </div>
+      <div class="campo"><label>Frequência</label><input id="ff" placeholder="Ex: Sextas às 19h, quinzenal"></div>
+      <div class="campo"><label>Descrição (opcional)</label><textarea id="fd" placeholder="Conte um pouco sobre o grupo..."></textarea></div>
+      <div class="campo"><label>Contato</label><input id="fco" placeholder="WhatsApp, email ou Instagram"></div>
+      <div class="vers-bl" style="margin:18px 0">
+        <p class="vers-t">"Os que creram estavam juntos e tinham tudo em comum." — Atos 2.44</p>
+      </div>
+      <button class="btn-s" style="width:100%;padding:14px" onclick="enviar()">Cadastrar minha Mesa</button>
+    </div>
+    <div class="form-ok" id="fok">
+      <div style="font-size:28px;margin-bottom:14px;opacity:.35">✦</div>
+      <div style="font-family:'Lora',serif;font-size:22px;color:var(--txt);margin-bottom:8px">Mesa cadastrada</div>
+      <p style="font-size:14px;color:var(--cinza);line-height:1.8">Seu grupo será revisado e aparecerá no mapa em breve.</p>
+    </div>
+  </div>
+</div>
+
+<hr class="divisor">
+
+<!-- ══ CTA FINAL ═════════════════════════════════ -->
+<section class="cta-final">
+  <div style="position:relative">
+    <span class="eyebrow" style="text-align:center;display:block">O próximo passo</span>
+    <h2 class="h-sec lora" style="text-align:center;font-size:clamp(26px,4vw,52px);max-width:580px;margin:0 auto 16px">
+      O convite ainda está<br><em>aberto para você.</em>
+    </h2>
+    <p class="p-sec" style="text-align:center;max-width:420px;margin:0 auto 48px">
+      "Vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos darei descanso." — Mateus 11.28 NVI
+    </p>
+    <div class="cta-btns">
+      <a href="ebook-desperto.pdf" download class="btn-s">Baixar Ebook 01 grátis</a>
+      <a href="#mesas" class="btn-o">Encontrar uma Mesa</a>
+      <button class="btn-o" onclick="abrirModal()">Abrir minha Mesa</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-brand">O Despertar</div>
+  <nav class="f-nav">
+    <a href="#convite">Sobre</a>
+    <a href="#ecossistema">Ecossistema</a>
+    <a href="#identidades">Os 12</a>
+    <a href="#mesas">Mesas</a>
+    <a href="ebook-desperto.pdf" download>Ebook</a>
+  </nav>
+  <div class="f-sign">O caminho é a mensagem</div>
+</footer>
+
+<script>
+function abrirModal(){document.getElementById('modal-bg').classList.add('open');document.body.style.overflow='hidden'}
+function fM(){document.getElementById('modal-bg').classList.remove('open');document.body.style.overflow=''}
+function fF(e){if(e.target===document.getElementById('modal-bg'))fM()}
+function enviar(){
+  const n=document.getElementById('fn').value.trim();
+  const c=document.getElementById('fc').value.trim();
+  const t=document.getElementById('ft').value;
+  const co=document.getElementById('fco').value.trim();
+  if(!n||!c||!t||!co){alert('Preencha nome, cidade, tipo e contato.');return}
+  // Supabase: await supabase.from('grupos').insert([{nome:n,cidade:c,...}])
+  document.getElementById('fw').style.display='none';
+  document.getElementById('fok').style.display='block';
+}
+</script>
+</body>
+</html>

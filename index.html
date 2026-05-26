@@ -97,13 +97,7 @@ body{background:var(--bg);color:var(--txt);font-family:'Inter',sans-serif;font-w
 .eco-link{display:inline-block;margin-top:14px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--terra);border-bottom:1px solid rgba(139,69,19,.3);padding-bottom:2px;text-decoration:none}
 
 /* ── OS 12 ───────────────────────────────────── */
-.doze{padding:96px 40px;background:linear-gradient(to bottom,var(--bg),rgba(193,122,58,.04),var(--bg))}
-.doze-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-top:52px}
-.doze-card{border:0.5px solid var(--linha);padding:20px 16px;transition:border-color .2s,background .2s;cursor:pointer;text-align:center}
-.doze-card:hover{border-color:rgba(139,69,19,.3);background:rgba(193,122,58,.03)}
-.doze-num{font-size:10px;color:var(--cinza);letter-spacing:2px;margin-bottom:6px}
-.doze-nome{font-family:'Lora',serif;font-size:15px;color:var(--txt);margin-bottom:4px}
-.doze-disc{font-size:12px;color:var(--cinza)}
+/* doze — substituído por CSS completo no bloco extra */
 
 /* ── MESAS ───────────────────────────────────── */
 .mesas{padding:96px 40px}
@@ -147,61 +141,56 @@ footer{padding:36px 40px;border-top:1px solid var(--linha);display:flex;justify-
   .c2{grid-template-columns:1fr}
   footer{flex-direction:column;text-align:center}
   .f-nav{justify-content:center}
+  .dp-right{order:-1}
 }
 
-/* ── OS 12 — EXPERIÊNCIA COMPLETA ───────────────── */
+
+/* ══ OS 12 — COMPLETO ══════════════════════════ */
 .doze{padding:96px 40px;background:linear-gradient(to bottom,var(--bg),rgba(193,122,58,.04),var(--bg))}
-.doze-intro{max-width:700px;margin:0 auto 52px}
-.doze-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:48px}
-.doze-card{border:0.5px solid var(--linha);padding:18px 14px;transition:all .2s;cursor:pointer;text-align:center;border-radius:4px;position:relative}
-.doze-card:hover{border-color:rgba(139,69,19,.4);background:rgba(193,122,58,.03);transform:translateY(-2px)}
-.doze-card.ativo{border:1.5px solid var(--terra);background:rgba(139,69,19,.04)}
+.doze-intro{max-width:700px;margin:0 auto 48px}
+.doze-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:40px}
+.doze-card{border:1px solid var(--linha);padding:18px 14px;transition:all .2s;cursor:pointer;text-align:center;border-radius:6px}
+.doze-card:hover{border-color:var(--terra);background:rgba(139,69,19,.04);transform:translateY(-2px)}
+.doze-card.ativo{border:2px solid var(--terra);background:rgba(139,69,19,.05)}
 .doze-num{font-size:10px;color:var(--cinza);letter-spacing:2px;margin-bottom:6px}
 .doze-nome{font-family:'Lora',serif;font-size:15px;color:var(--txt);margin-bottom:4px;line-height:1.3}
-.doze-disc{font-size:11px;color:var(--cinza)}
-.doze-tag{display:inline-block;margin-top:8px;font-size:10px;padding:2px 8px;border-radius:10px}
+.doze-disc{font-size:11px;color:var(--cinza);margin-bottom:8px}
+.doze-tag{display:inline-block;font-size:10px;padding:3px 9px;border-radius:10px;font-weight:400}
 
-/* Painel de detalhe */
-.doze-painel{display:none;border:1px solid rgba(139,69,19,.2);border-radius:4px;padding:36px;margin-bottom:48px;background:rgba(193,122,58,.02);animation:fadeIn .3s ease}
-.doze-painel.vis{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.dp-left{}
-.dp-num{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--terra);margin-bottom:8px;opacity:.8}
+/* Painel detalhe */
+.doze-painel{display:none;border:1px solid rgba(139,69,19,.2);border-radius:8px;padding:36px;margin-bottom:48px;background:rgba(193,122,58,.02)}
+.doze-painel.vis{display:grid;grid-template-columns:1fr 1fr;gap:40px;animation:fadeIn .35s ease}
+.dp-num{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--terra);margin-bottom:8px;opacity:.8}
 .dp-nome{font-family:'Lora',serif;font-size:clamp(22px,3vw,32px);color:var(--txt);margin-bottom:4px}
-.dp-disc{font-size:14px;color:var(--cinza);margin-bottom:20px}
-.dp-lema{font-family:'Lora',serif;font-style:italic;font-size:16px;color:var(--terra);margin-bottom:16px;line-height:1.5;border-left:2px solid rgba(139,69,19,.3);padding-left:16px}
-.dp-bio{font-size:14px;color:var(--cinza);line-height:1.85;margin-bottom:16px}
+.dp-disc{font-size:14px;color:var(--cinza);margin-bottom:18px}
+.dp-lema{font-family:'Lora',serif;font-style:italic;font-size:15px;color:var(--terra);margin-bottom:16px;line-height:1.5;border-left:2px solid rgba(139,69,19,.3);padding-left:16px}
+.dp-bio{font-size:14px;color:var(--cinza);line-height:1.85;margin-bottom:14px}
 .dp-vers{font-family:'Lora',serif;font-style:italic;font-size:13px;color:var(--cobre);border-left:2px solid var(--cobre);padding-left:14px;line-height:1.6;margin-bottom:6px}
-.dp-ref{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--cinza);margin-bottom:20px}
-.dp-pergunta{background:rgba(139,69,19,.05);border-radius:4px;padding:14px 16px;font-size:14px;color:var(--txt);line-height:1.7;margin-bottom:20px}
-.dp-pergunta::before{content:'Pergunta ·  ';font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terra);display:block;margin-bottom:6px;opacity:.8}
+.dp-ref{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--cinza);margin-bottom:18px}
+.dp-pergunta{background:rgba(139,69,19,.05);border-radius:6px;padding:14px 16px;font-size:14px;color:var(--txt);line-height:1.7;margin-bottom:20px}
+.dp-pergunta::before{content:'Pergunta · ';font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terra);display:block;margin-bottom:6px;opacity:.8}
 
-/* Cartão de identidade */
-.dp-right{}
-.cartao-wrap{position:relative}
-.cartao{width:100%;aspect-ratio:9/16;max-width:240px;margin:0 auto;display:block;border-radius:8px;overflow:hidden;position:relative;background:#1C1917}
-.cartao-bg{position:absolute;inset:0;opacity:.12}
-.cartao-inner{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:24px 20px}
-.cartao-top{display:flex;align-items:center;justify-content:space-between}
-.cartao-logo{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(245,242,236,.5)}
-.cartao-num-c{font-size:11px;color:rgba(245,242,236,.4);letter-spacing:2px}
-.cartao-mid{}
-.cartao-tag-c{font-size:9px;letter-spacing:4px;text-transform:uppercase;margin-bottom:10px;display:block}
-.cartao-nome-c{font-family:'Lora',serif;font-size:clamp(20px,4vw,28px);font-weight:600;color:#F5F2EC;line-height:1.1;margin-bottom:6px}
-.cartao-disc-c{font-size:12px;color:rgba(245,242,236,.6);margin-bottom:16px}
-.cartao-frase{font-family:'Lora',serif;font-style:italic;font-size:12px;color:rgba(245,242,236,.85);line-height:1.6;border-top:0.5px solid rgba(245,242,236,.15);padding-top:14px}
-.cartao-bottom{}
-.cartao-vers-c{font-size:10px;color:rgba(193,122,58,.9);line-height:1.5;margin-bottom:8px;font-style:italic}
-.cartao-site{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(245,242,236,.3)}
-.btn-compartilhar{display:block;width:100%;max-width:240px;margin:12px auto 0;background:var(--terra);color:#FAF7F2;border:none;padding:12px;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:background .3s;text-align:center}
-.btn-compartilhar:hover{background:var(--cobre)}
-.btn-wpp{display:block;width:100%;max-width:240px;margin:8px auto 0;background:#25D366;color:#fff;border:none;padding:12px;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:opacity .3s;text-align:center;text-decoration:none}
-.btn-wpp:hover{opacity:.9}
-.cartao-hint{font-size:11px;color:var(--cinza);text-align:center;margin-top:10px;line-height:1.6;max-width:240px;margin-left:auto;margin-right:auto}
+/* Cartão */
+.cartao-wrap{display:flex;flex-direction:column;align-items:center}
+.cartao{width:220px;height:390px;border-radius:12px;overflow:hidden;position:relative;background:#1C1917;box-shadow:0 8px 32px rgba(28,25,23,.25);flex-shrink:0}
+.cartao-bg-el{position:absolute;inset:0;pointer-events:none}
+.cartao-inner{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:22px 18px}
+.c-logo{font-size:9px;letter-spacing:4px;text-transform:uppercase;color:rgba(245,242,236,.4)}
+.c-num-el{font-size:10px;color:rgba(245,242,236,.35);letter-spacing:2px}
+.c-tag-el{font-size:8px;letter-spacing:4px;text-transform:uppercase;display:block;margin-bottom:8px}
+.c-nome-el{font-family:'Lora',serif;font-size:22px;font-weight:600;color:#F5F2EC;line-height:1.1;margin-bottom:4px}
+.c-disc-el{font-size:11px;color:rgba(245,242,236,.55);margin-bottom:14px}
+.c-frase-el{font-family:'Lora',serif;font-style:italic;font-size:11px;color:rgba(245,242,236,.8);line-height:1.6;border-top:0.5px solid rgba(245,242,236,.12);padding-top:12px}
+.c-vers-el{font-size:10px;color:rgba(193,122,58,.9);line-height:1.5;margin-bottom:6px;font-style:italic}
+.c-site-el{font-size:8px;letter-spacing:3px;text-transform:uppercase;color:rgba(245,242,236,.25)}
+.btn-wpp-share{display:block;width:220px;margin-top:14px;background:#25D366;color:#fff;border:none;padding:13px;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;border-radius:4px;text-align:center;text-decoration:none;transition:opacity .2s}
+.btn-wpp-share:hover{opacity:.88}
+.cartao-dica{font-size:12px;color:var(--cinza);text-align:center;margin-top:10px;line-height:1.7;max-width:220px;font-style:italic}
 
-@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:700px){
   .doze-painel.vis{grid-template-columns:1fr}
-  .dp-right{order:-1}
+  .doze-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
 }
 
 </style>
@@ -388,38 +377,35 @@ footer{padding:36px 40px;border-top:1px solid var(--linha);display:flex;justify-
           Leia o Ebook 01 e aprofunde sua jornada →
         </a>
       </div>
-      <div class="dp-right">
+            <div class="dp-right">
         <div class="cartao-wrap">
           <div class="cartao" id="cartao-preview">
-            <div class="cartao-bg" id="cartao-bg-el"></div>
+            <div class="cartao-bg-el" id="cartao-bg-el"></div>
             <div class="cartao-inner">
-              <div class="cartao-top">
-                <span class="cartao-logo">O DESPERTAR</span>
-                <span class="cartao-num-c" id="c-num"></span>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="c-logo">O DESPERTAR</span>
+                <span class="c-num-el" id="c-num"></span>
               </div>
-              <div class="cartao-mid">
-                <span class="cartao-tag-c" id="c-tag"></span>
-                <div class="cartao-nome-c" id="c-nome"></div>
-                <div class="cartao-disc-c" id="c-disc"></div>
-                <div class="cartao-frase" id="c-frase"></div>
+              <div>
+                <span class="c-tag-el" id="c-tag"></span>
+                <div class="c-nome-el" id="c-nome"></div>
+                <div class="c-disc-el" id="c-disc"></div>
+                <div class="c-frase-el" id="c-frase"></div>
               </div>
-              <div class="cartao-bottom">
-                <div class="cartao-vers-c" id="c-vers"></div>
-                <div class="cartao-site">despertar.com.br</div>
+              <div>
+                <div class="c-vers-el" id="c-vers"></div>
+                <div class="c-site-el">somosodespertar.com.br</div>
               </div>
             </div>
           </div>
-          <button class="btn-compartilhar" onclick="compartilharWpp()">
-            Compartilhar no WhatsApp
-          </button>
-          <a class="btn-wpp" id="btn-wpp-link" href="#" target="_blank">
-            Abrir WhatsApp →
+          <a class="btn-wpp-share" id="btn-wpp-link" href="#" target="_blank" rel="noopener">
+            📲 Compartilhar no WhatsApp
           </a>
-          <p class="cartao-hint">Envie para alguém e pergunte:<br><em>"Qual seria a sua identidade?"</em></p>
+          <p class="cartao-dica">"Qual seria a sua identidade?"<br>Envie para alguém e pergunte.</p>
         </div>
       </div>
+      </div>
     </div>
-
   </div>
 </section>
 
@@ -605,84 +591,84 @@ const OS12 = [
    vers:'"Encontramos o Messias." Ele o levou a Jesus.',
    ref:'João 1.41 — ACF',
    pergunta:'Quem você colocaria em contato com o Despertar hoje?',
-   frase:'Percebe o potencial nas pessoas — e as conecta com quem pode transformá-las.'},
+   frase:'Você foi feito para ser uma ponte. Não para o destino — para o Caminho.'},
   {num:'02',nome:'A Faísca',disc:'Pedro',tag:'Energia',cor:'#6B1A08',bg:'#FAECE7',
    lema:'"Senhor, para onde irei? Tu tens as palavras da vida eterna." João 6.68',
    bio:'Pedro era impulsivo, contraditório e apaixonado. Cortou orelha de soldado, negou Jesus três vezes — e foi escolhido como rocha da Igreja. Sua força não era a perfeição. Era a intensidade. Quando caía, levantava. Quando acreditava, saltava do barco.',
    vers:'"Tu és Pedro, e sobre esta pedra edificarei a minha igreja."',
    ref:'Mateus 16.18 — ACF',
    pergunta:'Em que área da sua vida você age com intensidade mesmo sem ter tudo resolvido?',
-   frase:'Age antes de pensar — e muda o mundo assim. Quando cai, levanta.'},
+   frase:'Você cai com barulho e levanta com fé. Isso não é fraqueza — é o que move o Reino.'},
   {num:'03',nome:'O Guardião',disc:'João',tag:'Amor',cor:'#26215C',bg:'#EEEDFE',
    lema:'"Deus é amor, e quem permanece no amor permanece em Deus." 1 Jo 4.16',
    bio:'João era chamado de "filho do trovão" mas ficou conhecido como o apóstolo do amor. Foi o único discípulo ao pé da cruz. Jesus confiou a ele o cuidado de Maria. Sua identidade era quem ele estava quando todos os outros tinham ido embora.',
    vers:'"Permanecei no meu amor."',
    ref:'João 15.9 — ACF',
    pergunta:'De quem você nunca vai embora?',
-   frase:'O que ama profundamente e nunca abandona. Presente quando todos foram embora.'},
+   frase:'Você fica quando todos vão. É isso que o amor de Deus parece de perto.'},
   {num:'04',nome:'O Profeta',disc:'Tiago Z.',tag:'Verdade',cor:'#412402',bg:'#FAEEDA',
    lema:'"Filho do trovão" — Marcos 3.17',
    bio:'Tiago era intenso, direto e corajoso a ponto de ser o primeiro apóstolo martirizado. Não era diplomático. Era verdadeiro. No Despertar, o Profeta não prega condenação — diz em voz alta o que todos estão sentindo mas ninguém tem coragem de nomear.',
    vers:'"A sabedoria que vem do alto é, antes de tudo, pura; depois, pacífica."',
    ref:'Tiago 3.17 — ACF',
    pergunta:'O que você consegue ver nas situações que outros ainda não perceberam?',
-   frase:'Fala o que ninguém quer ouvir — com coragem, não com crueldade.'},
+   frase:'Você foi dado às pessoas para que elas vejam o que ainda não conseguem ver.'},
   {num:'05',nome:'O Questionador',disc:'Filipe',tag:'Dúvida honesta',cor:'#042C53',bg:'#E6F1FB',
    lema:'"Senhor, mostra-nos o Pai." — João 14.8',
    bio:'Filipe perguntou a Jesus o que parecia uma heresia: "mostra-nos o Pai". Jesus não o repreendeu — respondeu com uma das mais profundas revelações do NT. Filipe descobriu que a dúvida honesta abre portas que o silêncio conformista mantém fechadas.',
    vers:'"Quem me viu, viu o Pai."',
    ref:'João 14.9 — ACF',
    pergunta:'Qual pergunta você tem medo de fazer em voz alta?',
-   frase:'Pergunta o que todos pensam mas ninguém diz — e abre portas com isso.'},
+   frase:'Sua pergunta não é falta de fé. É o início da revelação mais profunda.'},
   {num:'06',nome:'O Honesto',disc:'Natanael',tag:'Autenticidade',cor:'#173404',bg:'#EAF3DE',
    lema:'"Pode vir algo de bom de Nazaré?" — João 1.46',
    bio:'Natanael disse o que pensava antes de conhecer Jesus — e Jesus o elogiou: "Eis um verdadeiro israelita, em quem não há engano." Sua dúvida cínica virou a base de uma fé inabalável. O Honesto cria segurança para que os outros parem de fingir.',
    vers:'"Eis um verdadeiro israelita, em quem não há engano!"',
    ref:'João 1.47 — ACF',
    pergunta:'Em que área da sua vida você ainda está fingindo?',
-   frase:'Não finge. Nunca. Isso cria segurança para que os outros também parem.'},
+   frase:'Sua recusa em fingir é um ato de fé. Deus não precisa da sua máscara.'},
   {num:'07',nome:'O Restaurado',disc:'Mateus',tag:'Graça',cor:'#0C5A49',bg:'#E1F5EE',
    lema:'De cobrador de impostos a escritor do Evangelho.',
    bio:'Mateus era odiado. Jesus foi até a sua mesa e disse "me segue". Mateus levantou. Sem se explicar, sem pedir desculpa pública. A graça não exigiu que ele se justificasse primeiro. No Despertar, o Restaurado é a prova viva de que ninguém está longe demais.',
    vers:'"Não vim chamar justos, mas pecadores."',
    ref:'Mateus 9.13 — ACF',
    pergunta:'O que em você parecia impedir que Deus chegasse — mas não impediu?',
-   frase:'A prova viva de que ninguém está longe demais da graça.'},
+   frase:'O que em você parecia desqualificá-lo foi exatamente o que Jesus escolheu.'},
   {num:'08',nome:'O Investigador',disc:'Tomé',tag:'Profundidade',cor:'#042C53',bg:'#E6F1FB',
    lema:'"Se não vir, não crerei." — João 20.25',
    bio:'Tomé ficou famoso pela dúvida. Mas sua confissão final — "Meu Senhor e meu Deus" — é a mais completa dos Evangelhos. A profundidade da sua fé nasceu exatamente da profundidade da sua dúvida.',
    vers:'"Meu Senhor e meu Deus!"',
    ref:'João 20.28 — ACF',
    pergunta:'O que você precisou questionar fundo para poder crer de verdade?',
-   frase:'Duvida fundo — e por isso crê com uma profundidade que poucos alcançam.'},
+   frase:'Você precisou tocar para crer. Mas quando creu, disse o que nenhum outro disse.'},
   {num:'09',nome:'O Fiel',disc:'Tiago A.',tag:'Consistência',cor:'#2C2C2A',bg:'#F1EFE8',
    lema:'Quase não mencionado — sempre presente.',
    bio:'Tiago filho de Alfeu aparece poucas vezes nos Evangelhos. Mas estava lá. Nos três anos com Jesus. Na última ceia. No Pentecostes. Sua grandeza não era a visibilidade — era a fidelidade invisível que sustenta tudo.',
    vers:'"Quem é fiel no pouco, também é fiel no muito."',
    ref:'Lucas 16.10 — ACF',
    pergunta:'Em que lugar você está sendo fiel sem ninguém ver?',
-   frase:'Aparece. Sempre. Sem precisar de palco ou reconhecimento.'},
+   frase:'Você sustenta em silêncio o que outros carregam sob os holofotes.'},
   {num:'10',nome:'O Intercessor',disc:'Tadeu',tag:'Oração',cor:'#26215C',bg:'#EEEDFE',
    lema:'"Por que te manifestas a nós e não ao mundo?" — João 14.22',
    bio:'Tadeu fez uma das perguntas mais bonitas dos Evangelhos. Era sensível, perceptivo, buscava harmonia. No Despertar, o Intercessor é quem carrega os outros em oração antes que eles mesmos percebam que precisam.',
    vers:'"Orai uns pelos outros."',
    ref:'Tiago 5.16 — ACF',
    pergunta:'Quem você tem carregado em oração sem que eles saibam?',
-   frase:'Ora pelo que os outros ainda não sabem pedir. Sustenta em silêncio.'},
+   frase:'Você carrega em oração o que as pessoas ainda não sabem nomear como dor.'},
   {num:'11',nome:'O Ativador',disc:'Simão Z.',tag:'Ação',cor:'#6B1A08',bg:'#FAECE7',
    lema:'Revolucionário que aprendeu que o Reino não vem pela força.',
    bio:'Simão era zelote — um revolucionário político. Seguiu Jesus e descobriu que a revolução mais radical é interna. O Ativador mobiliza, convoca, move — com a energia de quem ainda acredita que o mundo pode ser diferente.',
-   vers:'"O reino dos céus sofre violência, e os violentos o arrebatam."',
-   ref:'Mateus 11.12 — ACF',
+   vers:'"Amarás o Senhor teu Deus com todo o teu coração, e com toda a tua alma, e com todo o teu entendimento."',
+   ref:'Mateus 22.37 — ACF',
    pergunta:'O que em você ainda se recusa a aceitar o mundo como ele é?',
-   frase:'Não aceita o status quo. Move pessoas à ação — pelo amor, não pelo poder.'},
+   frase:'Você ainda acredita que o mundo pode ser diferente. Isso não é ingenuidade — é vocação.'},
   {num:'12',nome:'O Semeador',disc:'André II',tag:'Pioneiro',cor:'#173404',bg:'#EAF3DE',
    lema:'Foi o primeiro. E foi buscar o próximo.',
    bio:'André merece dois momentos: o Conector — quem apresenta — e o Semeador — quem vai a lugares novos e começa o que não existia. No Despertar, toda nova Mesa começa com um Semeador: alguém que planta no silêncio, sem garantia de colheita.',
    vers:'"O que semeia em abundância, em abundância também ceifará."',
    ref:'2 Coríntios 9.6 — ACF',
    pergunta:'Onde você sente que algo precisa começar — e ainda não começou?',
-   frase:'Planta onde não há nada. Sem garantia de colheita. Porque a semente é boa.'},
+   frase:'Você começa o que outros vão colher. E Deus sabe o nome de quem planta no escuro.'},
 ]
 
 let ativo = null
@@ -715,7 +701,25 @@ function abrirIdentidade(i){
   document.getElementById('dp-pergunta').textContent = d.pergunta
 
   // cartão
-  document.getElementById('cartao-bg-el').style.cssText = 'background:radial-gradient(circle at 30% 50%,'+d.bg+' 0%,transparent 70%)'
+  // fundo do cartão — SVG evocativo por identidade
+  const svgFundos = {
+    '01': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><radialGradient id="rg" cx="50%" cy="55%" r="60%"><stop offset="0%" stop-color="#d4975a" stop-opacity="0.35"/><stop offset="100%" stop-color="#1C1917" stop-opacity="0"/></radialGradient></defs><rect width="220" height="390" fill="#1C1917"/><ellipse cx="110" cy="215" rx="90" ry="90" fill="url(#rg)"/><line x1="30" y1="280" x2="110" y2="215" stroke="#d4975a" stroke-opacity="0.2" stroke-width="1"/><line x1="190" y1="285" x2="110" y2="215" stroke="#d4975a" stroke-opacity="0.2" stroke-width="1"/><line x1="60" y1="320" x2="110" y2="215" stroke="#c8e6d0" stroke-opacity="0.12" stroke-width="0.8"/><line x1="160" y1="318" x2="110" y2="215" stroke="#c8e6d0" stroke-opacity="0.12" stroke-width="0.8"/><circle cx="110" cy="215" r="4" fill="#d4975a" fill-opacity="0.6"/></svg>`,
+    '02': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><radialGradient id="rg" cx="50%" cy="75%" r="55%"><stop offset="0%" stop-color="#c17a3a" stop-opacity="0.55"/><stop offset="60%" stop-color="#8B4513" stop-opacity="0.18"/><stop offset="100%" stop-color="#1C1917" stop-opacity="0"/></radialGradient></defs><rect width="220" height="390" fill="#100802"/><ellipse cx="110" cy="295" rx="80" ry="60" fill="url(#rg)"/><circle cx="95" cy="260" r="1.5" fill="#e8a060" fill-opacity="0.7"/><circle cx="118" cy="240" r="1" fill="#f0b878" fill-opacity="0.6"/><circle cx="105" cy="218" r="1.2" fill="#e8a060" fill-opacity="0.5"/><circle cx="126" cy="255" r="0.8" fill="#ffd090" fill-opacity="0.55"/><circle cx="88" cy="235" r="1" fill="#e8a060" fill-opacity="0.45"/><circle cx="130" cy="230" r="1.5" fill="#f0b878" fill-opacity="0.4"/><circle cx="100" cy="200" r="0.8" fill="#ffd090" fill-opacity="0.3"/><circle cx="115" cy="185" r="0.7" fill="#e8a060" fill-opacity="0.25"/></svg>`,
+    '03': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><radialGradient id="rg" cx="50%" cy="45%" r="65%"><stop offset="0%" stop-color="#7b6ecc" stop-opacity="0.3"/><stop offset="100%" stop-color="#1C1917" stop-opacity="0"/></radialGradient><linearGradient id="lg" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#26215C" stop-opacity="0.6"/><stop offset="100%" stop-color="#1C1917" stop-opacity="0"/></linearGradient></defs><rect width="220" height="390" fill="#080714"/><rect width="220" height="390" fill="url(#lg)"/><ellipse cx="110" cy="170" rx="100" ry="100" fill="url(#rg)"/><line x1="110" y1="70" x2="110" y2="270" stroke="#9d93e8" stroke-opacity="0.15" stroke-width="1"/><line x1="20" y1="170" x2="200" y2="170" stroke="#9d93e8" stroke-opacity="0.1" stroke-width="1"/><circle cx="110" cy="170" r="3" fill="#9d93e8" fill-opacity="0.5"/></svg>`,
+    '04': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><linearGradient id="lg" x1="0.3" y1="0" x2="0.7" y2="1"><stop offset="0%" stop-color="#e0a030" stop-opacity="0.65"/><stop offset="100%" stop-color="#1C1917" stop-opacity="0"/></linearGradient></defs><rect width="220" height="390" fill="#0e0804"/><polygon points="88,0 132,0 148,390 72,390" fill="url(#lg)"/><line x1="110" y1="0" x2="110" y2="390" stroke="#e8b040" stroke-opacity="0.07" stroke-width="0.5"/></svg>`,
+    '05': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><radialGradient id="rg" cx="50%" cy="48%" r="42%"><stop offset="0%" stop-color="#5a8fd0" stop-opacity="0.5"/><stop offset="100%" stop-color="#042C53" stop-opacity="0"/></radialGradient></defs><rect width="220" height="390" fill="#04091a"/><ellipse cx="110" cy="188" rx="80" ry="80" fill="url(#rg)"/><rect x="76" y="82" width="68" height="112" rx="34" fill="none" stroke="#5a8fd0" stroke-opacity="0.22" stroke-width="1"/><circle cx="110" cy="138" r="2" fill="#a0c8f0" fill-opacity="0.6"/></svg>`,
+    '06': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><radialGradient id="rg" cx="50%" cy="58%" r="55%"><stop offset="0%" stop-color="#68a84a" stop-opacity="0.38"/><stop offset="100%" stop-color="#1C1917" stop-opacity="0"/></radialGradient></defs><rect width="220" height="390" fill="#080e05"/><ellipse cx="110" cy="226" rx="80" ry="80" fill="url(#rg)"/><line x1="0" y1="226" x2="220" y2="226" stroke="#68a84a" stroke-opacity="0.16" stroke-width="0.8"/><circle cx="110" cy="226" r="5" fill="#68a84a" fill-opacity="0.45"/><circle cx="110" cy="226" r="12" fill="none" stroke="#68a84a" stroke-opacity="0.1" stroke-width="0.5"/></svg>`,
+    '07': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><linearGradient id="lg" x1="0.5" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#38b888" stop-opacity="0.45"/><stop offset="100%" stop-color="#0C5A49" stop-opacity="0"/></linearGradient></defs><rect width="220" height="390" fill="#03100c"/><ellipse cx="110" cy="-10" rx="70" ry="90" fill="url(#lg)"/><line x1="55" y1="205" x2="165" y2="205" stroke="#38b888" stroke-opacity="0.22" stroke-width="1"/><line x1="38" y1="212" x2="182" y2="212" stroke="#38b888" stroke-opacity="0.1" stroke-width="0.5"/><circle cx="110" cy="80" r="2.5" fill="#60d0a0" fill-opacity="0.4"/></svg>`,
+    '08': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><radialGradient id="rg" cx="55%" cy="50%" r="38%"><stop offset="0%" stop-color="#5878c8" stop-opacity="0.55"/><stop offset="100%" stop-color="#042C53" stop-opacity="0"/></radialGradient></defs><rect width="220" height="390" fill="#04060f"/><circle cx="122" cy="195" r="60" fill="url(#rg)"/><circle cx="122" cy="195" r="3" fill="#a0b8f0" fill-opacity="0.75"/><line x1="40" y1="195" x2="119" y2="195" stroke="#a0b8f0" stroke-opacity="0.28" stroke-width="0.8"/></svg>`,
+    '09': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><rect width="220" height="390" fill="#080806"/><circle cx="110" cy="155" r="2.5" fill="#f5f0e0" fill-opacity="0.88"/><circle cx="52" cy="105" r="0.9" fill="#f5f0e0" fill-opacity="0.28"/><circle cx="172" cy="128" r="0.7" fill="#f5f0e0" fill-opacity="0.22"/><circle cx="78" cy="195" r="0.6" fill="#f5f0e0" fill-opacity="0.18"/><circle cx="152" cy="180" r="0.9" fill="#f5f0e0" fill-opacity="0.2"/><circle cx="38" cy="168" r="0.5" fill="#f5f0e0" fill-opacity="0.15"/><circle cx="188" cy="210" r="0.7" fill="#f5f0e0" fill-opacity="0.18"/><circle cx="130" cy="240" r="0.5" fill="#f5f0e0" fill-opacity="0.12"/><circle cx="60" cy="248" r="0.4" fill="#f5f0e0" fill-opacity="0.1"/><line x1="110" y1="144" x2="110" y2="168" stroke="#f5f0e0" stroke-opacity="0.12" stroke-width="0.5"/></svg>`,
+    '10': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><linearGradient id="lg" x1="0.5" y1="1" x2="0.5" y2="0"><stop offset="0%" stop-color="#12102a" stop-opacity="1"/><stop offset="100%" stop-color="#38206a" stop-opacity="0.7"/></linearGradient><radialGradient id="rg" cx="50%" cy="28%" r="52%"><stop offset="0%" stop-color="#9070e0" stop-opacity="0.38"/><stop offset="100%" stop-color="#26215C" stop-opacity="0"/></radialGradient></defs><rect width="220" height="390" fill="url(#lg)"/><ellipse cx="110" cy="110" rx="95" ry="72" fill="url(#rg)"/><line x1="83" y1="235" x2="60" y2="178" stroke="#c0a8f8" stroke-opacity="0.2" stroke-width="1.5" stroke-linecap="round"/><line x1="137" y1="235" x2="160" y2="178" stroke="#c0a8f8" stroke-opacity="0.2" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+    '11': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><radialGradient id="rg" cx="40%" cy="55%" r="55%"><stop offset="0%" stop-color="#c83020" stop-opacity="0.42"/><stop offset="100%" stop-color="#1C1917" stop-opacity="0"/></radialGradient></defs><rect width="220" height="390" fill="#0e0404"/><ellipse cx="88" cy="215" rx="82" ry="82" fill="url(#rg)"/><path d="M 15 248 Q 78 206 142 248 Q 182 272 215 252" fill="none" stroke="#e05040" stroke-opacity="0.22" stroke-width="1"/><path d="M 15 264 Q 78 222 142 264 Q 182 288 215 268" fill="none" stroke="#e05040" stroke-opacity="0.12" stroke-width="0.8"/><path d="M 15 280 Q 78 238 142 280 Q 182 304 215 284" fill="none" stroke="#e05040" stroke-opacity="0.07" stroke-width="0.6"/></svg>`,
+    '12': `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="390" viewBox="0 0 220 390"><defs><linearGradient id="lg" x1="0.5" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#0e1208" stop-opacity="1"/><stop offset="100%" stop-color="#162608" stop-opacity="1"/></linearGradient><radialGradient id="rg" cx="50%" cy="80%" r="60%"><stop offset="0%" stop-color="#5a9020" stop-opacity="0.38"/><stop offset="100%" stop-color="#162608" stop-opacity="0"/></radialGradient></defs><rect width="220" height="390" fill="url(#lg)"/><ellipse cx="110" cy="312" rx="105" ry="58" fill="url(#rg)"/><line x1="0" y1="312" x2="220" y2="312" stroke="#5a9020" stroke-opacity="0.2" stroke-width="0.8"/><circle cx="92" cy="286" r="1.5" fill="#a8d060" fill-opacity="0.52"/><circle cx="118" cy="297" r="1" fill="#a8d060" fill-opacity="0.42"/><circle cx="134" cy="280" r="1.2" fill="#a8d060" fill-opacity="0.36"/><circle cx="76" cy="300" r="0.8" fill="#a8d060" fill-opacity="0.3"/></svg>`,
+  }
+  const svgStr = svgFundos[d.num] || ''
+  const bgEl = document.getElementById('cartao-bg-el')
+  bgEl.style.cssText = ''
+  bgEl.innerHTML = svgStr
   document.getElementById('c-num').textContent = d.num + ' / 12'
   document.getElementById('c-tag').style.color = d.cor.replace(')',',0.8)').replace('rgb','rgba') || d.cor
   document.getElementById('c-tag').textContent = d.tag.toUpperCase()
@@ -726,20 +730,11 @@ function abrirIdentidade(i){
 
   // link whatsapp
   const msg = encodeURIComponent(
-    'Eu descobri minha identidade no Despertar 🔥
-
-' +
-    '*' + d.nome + '* — baseado em ' + d.disc + '
-
-' +
-    '"' + d.frase + '"
-
-' +
-    d.vers + '
-
-' +
-    'Qual seria a sua identidade?
-Descubra em: despertar.com.br/identidades'
+    'Eu descobri minha identidade no Despertar \ud83d\udd25\n\n' +
+    '*' + d.nome + '* \u2014 baseado em ' + d.disc + '\n\n' +
+    '"' + d.frase + '"\n\n' +
+    d.vers + '\n\n' +
+    'Qual seria a sua identidade?\nDescubra em: somosodespertar.com.br/identidades'
   )
   document.getElementById('btn-wpp-link').href = 'https://wa.me/?text=' + msg
 
